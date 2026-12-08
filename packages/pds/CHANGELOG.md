@@ -1,5 +1,13 @@
 # @atproto/pds
 
+## 0.6.7
+
+### Patch Changes
+
+- [#6136](https://github.com/bluesky-social/atproto/pull/6136) [`be6ddda`](https://github.com/bluesky-social/atproto/commit/be6ddda6ef9d0ce340831f86aca239f27271a7d7) Thanks [@foysalit](https://github.com/foysalit)! - Block self-service account deletion confirmation while the account is taken down.
+
+- [#6094](https://github.com/bluesky-social/atproto/pull/6094) [`7081935`](https://github.com/bluesky-social/atproto/commit/7081935c79ded94a1c38b3e53a497f0ad6532fc6) Thanks [@foysalit](https://github.com/foysalit)! - Skip invite-history queries and omit `invites` and `invitedBy` from admin account views when the PDS allows open registration.
+
 ## 0.6.6
 
 ### Patch Changes

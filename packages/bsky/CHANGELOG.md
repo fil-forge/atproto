@@ -1,5 +1,11 @@
 # @atproto/bsky
 
+## 0.5.36
+
+### Patch Changes
+
+- [#6143](https://github.com/bluesky-social/atproto/pull/6143) [`7efcd99`](https://github.com/bluesky-social/atproto/commit/7efcd999fe8fa2df447cc771b63c48c03a5e017d) Thanks [@treethought](https://github.com/treethought)! - Route AppView search endpoints through the current Search RPCs. `BSKY_SEARCH_URL` now expects a Search Connect endpoint; when unset, AppView uses the dataplane, with no request-time fallback between them. Remove the Search V2 gate, override header, and `BSKY_SEARCH_ENDPOINT` alias.
+
 ## 0.5.35
 
 ### Patch Changes
